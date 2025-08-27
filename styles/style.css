@@ -1,0 +1,44 @@
+
+        #tPrincipal {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: rgb(239, 160, 23);
+        }
+
+        .tSecundario {
+            color: chocolate;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        p {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 23px;
+        }
+
+        table, th, tr {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        table {
+            background-color: bisque;
+            color: rgb(119, 32, 32);
+            width: 2rem;
+            height: 10rem;
+        }
+
+        #seção {
+           background-color: darksalmon;
+           padding: 0.6rem;
+           width: 6rem;
+           text-align: center;
+        }
+
+    html {
+        margin: 5rem 0rem;
+        padding: 10rem;
+        background-color: rgb(255, 233, 224);
+    }
