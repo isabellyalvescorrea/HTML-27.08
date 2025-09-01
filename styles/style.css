@@ -1,17 +1,28 @@
 
-        #tPrincipal {
+        .tPrincipal {
             font-family: Georgia, 'Times New Roman', Times, serif;
-            color: rgb(239, 160, 23);
+            color: #C4170D;
+            border: solid 5px black;
+            width: auto;
+            padding: 10px;
+            margin: 20px;
+            background-color: rgb(244, 195, 131);
+            text-align: center;
         }
 
-        .tSecundario {
-            color: chocolate;
-            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-        }
+            
 
-        p {
+
+        div {
             font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
             font-size: 23px;
+            background-color: rgb(218, 174, 174);
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        .margindiv {
+            margin-top: 20px;
         }
 
         table, th, tr {
@@ -20,9 +31,14 @@
         }
 
         ul {
-            list-style: none;
+            color: crimson;
         }
 
+        ol li {
+            color: darkblue;
+        }
+
+       
         table {
             background-color: bisque;
             color: rgb(119, 32, 32);
@@ -38,7 +54,5 @@
         }
 
     html {
-        margin: 5rem 0rem;
-        padding: 10rem;
         background-color: rgb(255, 233, 224);
     }
